@@ -29,11 +29,15 @@
     "@babel/preset-env": "^7.23.0",
     "@babel/preset-typescript": "^7.28.5",
     "@types/jest": "^30.0.0",
-    "babel-jest": "^29.7.0",
-    "jest": "^29.7.0",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2",
     "typescript": "^5.3.0"
   },
   "files": [
     "dist"
-  ]
+  ],
+  "resolutions": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
+  }
 }
